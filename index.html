@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SP Outdoor Solutions | Luxury Landscaping Darlington</title>
+<meta name="description" content="Premium landscaping, paving, fencing and outdoor transformations in Darlington. Led by Danny & his team. 5 star rated. Get a free WhatsApp quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest: #1C3A2B;
+  --forest2: #2A5240;
+  --moss: #3D6B50;
+  --sage: #7A9E89;
+  --sage-light: #B5CEBC;
+  --cream: #F7F3EC;
+  --stone: #E8E0D0;
+  --sand: #D4C9B0;
+  --warm: #C9B99A;
+  --gold: #B8922A;
+  --gold2: #D4A93A;
+  --white: #FDFAF6;
+  --dark: #131A15;
+  --text: #2A3028;
+  --text2: #556655;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--white);
+  color: var(--text);
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── CUSTOM CURSOR ── */
+.cursor {
+  width: 8px; height: 8px;
+  background: var(--forest);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9999;
+  transition: transform 0.15s ease;
+  mix-blend-mode: multiply;
+}
+.cursor-ring {
+  width: 36px; height: 36px;
+  border: 1px solid var(--moss);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9998;
+  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.3s;
+  opacity: 0.5;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.4rem 5rem;
+  transition: background 0.4s, padding 0.4s;
+}
+nav.scrolled {
+  background: rgba(253,250,246,0.96);
+  backdrop-filter: blur(16px);
+  padding: 1rem 5rem;
+  border-bottom: 1px solid var(--stone);
+}
+
+.nav-brand {
+  display: flex; flex-direction: column; gap: 0;
+  text-decoration: none;
+}
+.nav-brand-main {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--forest);
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+.nav-brand-sub {
+  font-size: 0.62rem;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.nav-links {
+  display: flex; gap: 2.5rem; list-style: none;
+}
+.nav-links a {
+  font-size: 0.78rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text2);
+  text-decoration: none;
+  transition: color 0.2s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0; right: 0;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+.nav-links a:hover { color: var(--forest); }
+.nav-links a:hover::after { transform: scaleX(1); }
+
+.nav-cta {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--white) !important;
+  background: var(--forest);
+  padding: 0.65rem 1.6rem;
+  border-radius: 0;
+  text-decoration: none;
+  transition: background 0.25s;
+}
+.nav-cta:hover { background: var(--forest2) !important; }
+.nav-cta::after { display: none !important; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left {
+  background: var(--forest);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 8rem 5rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* organic leaf pattern */
+.hero-left::before {
+  content: '';
+  position: absolute;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(61,107,80,0.4) 0%, transparent 70%);
+  top: -100px; right: -100px;
+  pointer-events: none;
+}
+
+.hero-left::after {
+  content: '';
+  position: absolute;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184,146,42,0.15) 0%, transparent 70%);
+  bottom: 100px; left: -50px;
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 1rem;
+  margin-bottom: 2rem;
+  animation: fadeUp 1s ease both;
+}
+.hero-eyebrow-line { width: 30px; height: 1px; background: var(--gold); }
+.hero-eyebrow-text {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--sage-light);
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  font-weight: 300;
+  line-height: 1.0;
+  color: var(--white);
+  margin-bottom: 2rem;
+  animation: fadeUp 1s 0.1s ease both;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--sage-light);
+  display: block;
+}
+
+.hero-title .outline-text {
+  -webkit-text-stroke: 1px var(--sage);
+  color: transparent;
+}
+
+.hero-desc {
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(253,250,246,0.65);
+  max-width: 380px;
+  margin-bottom: 3rem;
+  animation: fadeUp 1s 0.2s ease both;
+}
+
+.hero-actions {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  animation: fadeUp 1s 0.3s ease both;
+}
+
+.btn-wa {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-size: 0.75rem; font-weight: 400;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--forest);
+  background: var(--gold2);
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  transition: all 0.25s;
+  position: relative; overflow: hidden;
+}
+.btn-wa::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: var(--gold);
+  transform: translateX(-100%);
+  transition: transform 0.3s;
+}
+.btn-wa:hover::before { transform: translateX(0); }
+.btn-wa span { position: relative; z-index: 1; }
+.btn-wa svg { position: relative; z-index: 1; }
+
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-size: 0.75rem; font-weight: 300;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--sage-light);
+  background: transparent;
+  padding: 0.9rem 2rem;
+  border: 1px solid rgba(181,206,188,0.3);
+  text-decoration: none;
+  transition: all 0.25s;
+}
+.btn-outline:hover { border-color: var(--sage-light); color: var(--white); }
+
+/* hero right */
+.hero-right {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: brightness(0.85) saturate(0.9);
+  transition: transform 8s ease;
+  transform-origin: center;
+}
+
+.hero:hover .hero-img { transform: scale(1.03); }
+
+.hero-right::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(270deg, transparent 50%, var(--forest) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* floating review card */
+.hero-review {
+  position: absolute;
+  bottom: 3rem; left: -3rem;
+  background: var(--white);
+  padding: 1.5rem 2rem;
+  z-index: 10;
+  max-width: 280px;
+  box-shadow: 0 30px 80px rgba(28,58,43,0.25);
+  animation: fadeUp 1s 0.6s ease both;
+}
+.review-stars { color: var(--gold2); font-size: 0.85rem; letter-spacing: 3px; margin-bottom: 0.6rem; }
+.review-text { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-style: italic; color: var(--text); line-height: 1.5; margin-bottom: 0.8rem; }
+.review-author { font-size: 0.7rem; font-weight: 300; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text2); }
+
+/* hero bottom stat bar */
+.hero-stats {
+  position: absolute;
+  bottom: 0; left: 0;
+  background: rgba(28,58,43,0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  padding: 1.2rem 5rem;
+  gap: 4rem;
+  z-index: 20;
+  animation: fadeUp 1s 0.5s ease both;
+}
+.hero-stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem; font-weight: 300;
+  color: var(--gold2); line-height: 1;
+  display: block;
+}
+.hero-stat-label {
+  font-size: 0.62rem; font-weight: 300;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--sage-light);
+  display: block; margin-top: 0.2rem;
+}
+
+/* ── MARQUEE ── */
+.marquee-wrap {
+  background: var(--forest2);
+  padding: 0.9rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-inner {
+  display: inline-flex;
+  animation: marquee 30s linear infinite;
+}
+.marquee-item {
+  font-size: 0.7rem; font-weight: 300;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--sage-light);
+  padding: 0 2.5rem;
+}
+.marquee-dot {
+  color: var(--gold);
+  padding: 0 0.3rem;
+}
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ── SECTION BASE ── */
+section { padding: 8rem 0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 5rem; }
+
+.eyebrow {
+  display: flex; align-items: center; gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+.eyebrow-line { width: 24px; height: 1px; background: var(--gold); }
+.eyebrow-text {
+  font-size: 0.65rem; font-weight: 300;
+  letter-spacing: 0.25em; text-transform: uppercase;
+  color: var(--gold);
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  font-weight: 300; line-height: 1.1;
+  color: var(--forest);
+}
+
+h2 em { font-style: italic; color: var(--moss); }
+
+/* ── SERVICES ── */
+.services-section { background: var(--cream); }
+
+.services-header {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: end;
+  margin-bottom: 5rem;
+}
+
+.services-intro {
+  font-size: 1rem; font-weight: 300;
+  line-height: 1.9; color: var(--text2);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  background: var(--sand);
+}
+
+.service-card {
+  background: var(--white);
+  padding: 3rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: background 0.3s;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--forest));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+.service-card:hover { background: var(--forest); }
+.service-card:hover::before { transform: scaleX(1); }
+.service-card:hover .service-num { color: rgba(253,250,246,0.25); }
+.service-card:hover h3 { color: var(--white); }
+.service-card:hover p { color: rgba(253,250,246,0.6); }
+.service-card:hover .service-icon-wrap { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.15); }
+.service-card:hover .service-icon-wrap svg { stroke: var(--gold2); }
+
+.service-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem; font-weight: 300;
+  color: var(--stone); line-height: 1;
+  position: absolute; top: 1.5rem; right: 2rem;
+  transition: color 0.3s;
+  user-select: none;
+}
+
+.service-icon-wrap {
+  width: 48px; height: 48px;
+  border: 1px solid var(--stone);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s;
+}
+
+.service-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem; font-weight: 400;
+  color: var(--forest); margin-bottom: 0.8rem;
+  transition: color 0.3s;
+}
+
+.service-card p {
+  font-size: 0.85rem; font-weight: 300;
+  line-height: 1.7; color: var(--text2);
+  transition: color 0.3s;
+}
+
+/* ── ABOUT ── */
+.about-section { background: var(--white); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7rem; align-items: center;
+}
+
+.about-img-stack { position: relative; }
+
+.about-img-main {
+  width: 100%; aspect-ratio: 3/4;
+  object-fit: cover;
+  filter: saturate(0.85);
+  display: block;
+}
+
+.about-img-accent {
+  position: absolute;
+  bottom: -3rem; right: -3rem;
+  width: 55%; aspect-ratio: 4/3;
+  object-fit: cover;
+  filter: saturate(0.85);
+  border: 6px solid var(--white);
+  box-shadow: 0 20px 60px rgba(28,58,43,0.2);
+}
+
+.about-badge {
+  position: absolute;
+  top: 3rem; left: -2rem;
+  background: var(--forest);
+  color: var(--white);
+  padding: 1.5rem;
+  text-align: center;
+  min-width: 100px;
+  box-shadow: 0 15px 40px rgba(28,58,43,0.3);
+}
+.about-badge-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem; font-weight: 300;
+  color: var(--gold2); line-height: 1;
+  display: block;
+}
+.about-badge-label {
+  font-size: 0.6rem; font-weight: 300;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--sage-light);
+  display: block; margin-top: 0.3rem;
+}
+
+.about-content { padding-top: 2rem; }
+
+.about-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem; font-weight: 300;
+  font-style: italic;
+  color: var(--forest);
+  line-height: 1.5;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--gold);
+  margin-bottom: 2rem;
+}
+
+.about-body {
+  font-size: 0.9rem; font-weight: 300;
+  line-height: 1.9; color: var(--text2);
+  margin-bottom: 1.5rem;
+}
+
+.services-list {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0.5rem; margin-top: 2rem;
+}
+
+.services-list-item {
+  display: flex; align-items: center; gap: 0.6rem;
+  font-size: 0.82rem; font-weight: 300;
+  color: var(--text2);
+}
+.services-list-item::before {
+  content: '';
+  width: 5px; height: 5px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── WHATSAPP QUOTE ── */
+.quote-section { background: var(--forest); position: relative; overflow: hidden; }
+
+.quote-section::before {
+  content: 'GET A QUOTE';
+  position: absolute;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14vw; font-weight: 300;
+  letter-spacing: 0.05em;
+  color: rgba(255,255,255,0.03);
+  white-space: nowrap;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.quote-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem; align-items: start;
+  position: relative;
+}
+
+.quote-left .eyebrow-line { background: var(--gold2); }
+.quote-left .eyebrow-text { color: var(--gold2); }
+
+.quote-left h2 { color: var(--white); margin-bottom: 1.5rem; }
+.quote-left h2 em { color: var(--sage-light); }
+
+.quote-left p {
+  font-size: 0.9rem; font-weight: 300;
+  line-height: 1.9; color: rgba(253,250,246,0.6);
+  margin-bottom: 2.5rem;
+}
+
+.quote-perks {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.quote-perk {
+  display: flex; align-items: center; gap: 1rem;
+  font-size: 0.82rem; font-weight: 300;
+  letter-spacing: 0.04em;
+  color: rgba(253,250,246,0.7);
+}
+.perk-dot {
+  width: 6px; height: 6px;
+  background: var(--gold2); border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* WhatsApp form */
+.wa-form {
+  background: var(--white);
+  padding: 3rem;
+}
+
+.wa-form-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem; font-weight: 400;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+  display: flex; align-items: center; gap: 0.8rem;
+}
+
+.wa-icon { color: #25D366; }
+
+.wa-form-sub {
+  font-size: 0.78rem; font-weight: 300;
+  color: var(--text2); margin-bottom: 2rem;
+  letter-spacing: 0.04em;
+}
+
+.form-field {
+  margin-bottom: 1.2rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.65rem; font-weight: 400;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--text2); margin-bottom: 0.5rem;
+}
+
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--stone);
+  background: var(--cream);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.88rem; font-weight: 300;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  border-radius: 0;
+  appearance: none;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--forest);
+  background: var(--white);
+}
+
+.form-textarea { resize: vertical; min-height: 100px; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.btn-wa-submit {
+  width: 100%;
+  display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+  background: #25D366;
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.78rem; font-weight: 400;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s;
+  margin-top: 1.5rem;
+}
+.btn-wa-submit:hover { background: #1ebe5a; transform: translateY(-2px); }
+.btn-wa-submit:active { transform: translateY(0); }
+
+/* ── REVIEW ── */
+.review-section { background: var(--cream); }
+
+.review-header { text-align: center; margin-bottom: 4rem; }
+.review-header .eyebrow { justify-content: center; }
+.review-header .eyebrow-text { text-align: center; }
+
+.review-card-main {
+  max-width: 780px; margin: 0 auto;
+  background: var(--white);
+  padding: 4rem;
+  position: relative;
+  box-shadow: 0 40px 100px rgba(28,58,43,0.08);
+}
+
+.review-card-main::before {
+  content: '\201C';
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 10rem; font-weight: 300;
+  color: var(--stone);
+  position: absolute;
+  top: 1rem; left: 2.5rem;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.review-card-main .review-stars { color: var(--gold2); font-size: 1rem; letter-spacing: 4px; margin-bottom: 1.5rem; }
+.review-card-main .review-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem; font-style: italic; font-weight: 300;
+  color: var(--text); line-height: 1.7;
+  margin-bottom: 2rem; position: relative;
+}
+
+.reviewer-info {
+  display: flex; align-items: center; gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--stone);
+}
+.reviewer-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--forest); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+}
+.reviewer-name { font-size: 0.88rem; font-weight: 400; color: var(--forest); }
+.reviewer-meta { font-size: 0.72rem; font-weight: 300; color: var(--text2); letter-spacing: 0.06em; }
+
+.review-google-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.68rem; font-weight: 300; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--text2);
+  padding: 0.4rem 0.8rem; border: 1px solid var(--stone);
+  margin-left: auto;
+}
+
+/* ── CONTACT / HOURS ── */
+.contact-section { background: var(--white); }
+
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.contact-panel {
+  padding: 2.5rem;
+  border: 1px solid var(--stone);
+}
+
+.contact-panel h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem; font-weight: 400;
+  color: var(--forest);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--stone);
+}
+
+.contact-row {
+  display: flex; align-items: flex-start; gap: 0.8rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.contact-row:last-child { border-bottom: none; }
+.contact-icon {
+  width: 30px; height: 30px;
+  background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.contact-icon svg { width: 14px; height: 14px; stroke: var(--forest); fill: none; }
+.contact-label { font-size: 0.62rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); display: block; margin-bottom: 0.2rem; }
+.contact-value { font-size: 0.88rem; font-weight: 300; color: var(--text); text-decoration: none; }
+.contact-value:hover { color: var(--forest); }
+
+.hours-row {
+  display: flex; justify-content: space-between;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  font-size: 0.85rem; font-weight: 300;
+}
+.hours-row:last-child { border-bottom: none; }
+.hours-day { font-size: 0.72rem; font-weight: 300; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text2); }
+.hours-time { color: var(--text); }
+.hours-open { color: var(--moss); font-weight: 400; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+
+.wa-direct {
+  display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+  background: #25D366;
+  color: var(--white);
+  padding: 1.1rem;
+  text-decoration: none;
+  font-size: 0.75rem; font-weight: 400;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  margin-top: 1.5rem;
+  transition: background 0.2s;
+}
+.wa-direct:hover { background: #1ebe5a; }
+
+/* ── CTA ── */
+.cta-section {
+  background: var(--stone);
+  padding: 6rem 0;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231C3A2B' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.cta-section h2 { margin-bottom: 1rem; }
+.cta-section p {
+  font-size: 1rem; font-weight: 300;
+  color: var(--text2); margin-bottom: 2.5rem; line-height: 1.7;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--dark);
+  padding: 4rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem; margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem; font-weight: 400;
+  color: var(--white); display: block;
+  margin-bottom: 0.3rem;
+}
+.footer-brand-sub {
+  font-size: 0.62rem; font-weight: 300;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--sage); margin-bottom: 1rem; display: block;
+}
+.footer-tagline {
+  font-size: 0.85rem; font-weight: 300;
+  color: rgba(255,255,255,0.4); line-height: 1.7;
+  max-width: 260px;
+}
+
+.footer-col-title {
+  font-size: 0.62rem; font-weight: 400;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 1.2rem;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.5rem; }
+.footer-links a {
+  font-size: 0.85rem; font-weight: 300;
+  color: rgba(255,255,255,0.45); text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--sage-light); }
+
+.footer-bottom {
+  display: flex; justify-content: space-between;
+  font-size: 0.7rem; font-weight: 300;
+  letter-spacing: 0.08em; color: rgba(255,255,255,0.25);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* floating WA button */
+.wa-float {
+  position: fixed; bottom: 2rem; right: 2rem;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 30px rgba(37,211,102,0.4);
+  z-index: 400;
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s;
+  animation: pulse 2s 3s ease infinite;
+}
+.wa-float:hover { transform: scale(1.1); box-shadow: 0 12px 40px rgba(37,211,102,0.5); }
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 8px 30px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 8px 50px rgba(37,211,102,0.7); }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 960px) {
+  nav { padding: 1.2rem 1.5rem; }
+  .nav-links { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-left { padding: 7rem 1.5rem 4rem; min-height: 80vh; }
+  .hero-right { height: 50vh; }
+  .hero-right::before { display: none; }
+  .hero-review { left: 1rem; bottom: 1rem; }
+  .hero-stats { padding: 1rem 1.5rem; gap: 2rem; }
+  .container { padding: 0 1.5rem; }
+  section { padding: 5rem 0; }
+  .services-header { grid-template-columns: 1fr; gap: 2rem; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-img-accent { display: none; }
+  .about-badge { display: none; }
+  .quote-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { flex-direction: column; gap: 0.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Floating WA -->
+<a href="https://wa.me/447456923739" class="wa-float" target="_blank" aria-label="WhatsApp us">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-brand">
+    <span class="nav-brand-main">SP Outdoor Solutions</span>
+    <span class="nav-brand-sub">Luxury Landscaping · Darlington</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#quote" class="nav-cta">Free Quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span class="hero-eyebrow-text">Darlington & Surrounding Areas</span>
+    </div>
+    <h1 class="hero-title">
+      Outdoor<br>
+      <em>Spaces</em><br>
+      <span class="outline-text">Transformed</span>
+    </h1>
+    <p class="hero-desc">From plain gardens to stunning outdoor living spaces. Paving, landscaping, fencing, tiling and more — led by Danny and his expert team.</p>
+    <div class="hero-actions">
+      <a href="#quote" class="btn-wa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>WhatsApp Quote</span>
+      </a>
+      <a href="#services" class="btn-outline">View Services</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <span class="hero-stat-num">5.0</span>
+        <span class="hero-stat-label">Google Rating</span>
+      </div>
+      <div>
+        <span class="hero-stat-num">24/7</span>
+        <span class="hero-stat-label">Always Open</span>
+      </div>
+      <div>
+        <span class="hero-stat-num">100%</span>
+        <span class="hero-stat-label">Satisfaction</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img class="hero-img"
+      src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=85&auto=format&fit=crop"
+      alt="Beautiful landscaped garden">
+    <div class="hero-review">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Made our original design even better with their suggestions along the way."</p>
+      <div class="review-author">Millie R. — Google Review</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span class="marquee-item">Paving <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Porcelain Tiling <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Fencing <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Landscaping <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Power Washing <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Guttering <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Groundskeeping <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Garden Design <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Commercial Contracts <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Outdoor Makeovers <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Paving <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Porcelain Tiling <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Fencing <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Landscaping <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Power Washing <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Guttering <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Groundskeeping <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Garden Design <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Commercial Contracts <span class="marquee-dot">·</span></span>
+    <span class="marquee-item">Outdoor Makeovers <span class="marquee-dot">·</span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div>
+        <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">What We Do</span></div>
+        <h2>Crafting <em>Exceptional</em><br>Outdoor Spaces</h2>
+      </div>
+      <p class="services-intro">From homes to hotels and businesses — SP Outdoor Solutions handles every outdoor project with precision, care and a genuine passion for beautiful results. Previously known as SP Property Maintenance.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3>Paving & Porcelain Tiling</h3>
+        <p>Premium paving and outdoor porcelain tiling installations that transform driveways, patios and paths into stunning features.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Fencing</h3>
+        <p>Solid, stylish fencing solutions for homes and commercial properties. Privacy, security and kerb appeal — all in one.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+        <h3>Garden Design & Landscaping</h3>
+        <p>Full garden transformations from blank canvas to beautifully designed outdoor living spaces. We bring your vision to life.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">04</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Power Washing</h3>
+        <p>Professional power washing to restore patios, driveways, decking and walls to their original condition.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">05</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <h3>Guttering</h3>
+        <p>Guttering installation, repair and cleaning. Keep your property protected from water damage year-round.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">06</span>
+        <div class="service-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21V11h6v10"/></svg>
+        </div>
+        <h3>Hotels & Commercial</h3>
+        <p>Landscaping contracts, groundskeeping and full outdoor makeovers for hotels, businesses and commercial properties.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-stack reveal">
+        <img class="about-img-main"
+          src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700&q=85&auto=format&fit=crop"
+          alt="Beautiful garden">
+        <img class="about-img-accent"
+          src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=500&q=80&auto=format&fit=crop"
+          alt="Landscaping work">
+        <div class="about-badge">
+          <span class="about-badge-num">5★</span>
+          <span class="about-badge-label">Rated</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">About Us</span></div>
+        <h2>Danny & His Team.<br><em>Your Garden,</em> Our Craft.</h2>
+        <blockquote class="about-quote">"They took the time to understand our needs & our garden is looking amazing."</blockquote>
+        <p class="about-body">SP Outdoor Solutions was born from a genuine love of transforming outdoor spaces. Led by Danny, we work with homeowners, hotels and businesses across Darlington and the surrounding area to create outdoor environments that are not just beautiful — but genuinely usable.</p>
+        <p class="about-body">Whether you need a full garden redesign, new paving, fencing or regular groundskeeping, we approach every project with the same care and attention. Previously trading as SP Property Maintenance, our reputation is built on results.</p>
+        <div class="services-list">
+          <div class="services-list-item">Paving & Porcelain Tiling</div>
+          <div class="services-list-item">Garden Design</div>
+          <div class="services-list-item">Fencing</div>
+          <div class="services-list-item">Power Washing</div>
+          <div class="services-list-item">Guttering</div>
+          <div class="services-list-item">Commercial Contracts</div>
+          <div class="services-list-item">Landscaping</div>
+          <div class="services-list-item">Groundskeeping</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP QUOTE -->
+<section class="quote-section" id="quote">
+  <div class="container">
+    <div class="quote-inner">
+      <div class="quote-left reveal">
+        <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Free Quote</span></div>
+        <h2>Get Your <em>Free</em><br>WhatsApp Quote</h2>
+        <p>Tell us about your project and we'll get back to you on WhatsApp — fast, friendly and no obligation. Most quotes turned around same day.</p>
+        <div class="quote-perks">
+          <div class="quote-perk"><div class="perk-dot"></div>No obligation — completely free</div>
+          <div class="quote-perk"><div class="perk-dot"></div>Same day response on WhatsApp</div>
+          <div class="quote-perk"><div class="perk-dot"></div>Homes, hotels & commercial welcome</div>
+          <div class="quote-perk"><div class="perk-dot"></div>Darlington & surrounding areas</div>
+          <div class="quote-perk"><div class="perk-dot"></div>Open 24 hours</div>
+        </div>
+      </div>
+      <div class="wa-form reveal">
+        <h3 class="wa-form-title">
+          <svg class="wa-icon" width="24" height="24" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Quick Quote
+        </h3>
+        <p class="wa-form-sub">Fill in the details below — we'll send your quote straight to WhatsApp</p>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label" for="fname">Your Name</label>
+            <input type="text" id="fname" class="form-input" placeholder="First name">
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="phone">Phone Number</label>
+            <input type="tel" id="phone" class="form-input" placeholder="+44...">
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="service">Service Required</label>
+          <select id="service" class="form-select">
+            <option value="" disabled selected>Select a service...</option>
+            <option>Paving & Porcelain Tiling</option>
+            <option>Garden Design & Landscaping</option>
+            <option>Fencing</option>
+            <option>Power Washing</option>
+            <option>Guttering</option>
+            <option>Commercial / Hotel Contract</option>
+            <option>Full Garden Transformation</option>
+            <option>Multiple Services</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="property">Property Type</label>
+          <select id="property" class="form-select">
+            <option value="" disabled selected>Select type...</option>
+            <option>Residential Home</option>
+            <option>Hotel / B&B</option>
+            <option>Commercial Business</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="details">Project Details</label>
+          <textarea id="details" class="form-textarea" placeholder="Briefly describe your project — size, ideas, timescale..."></textarea>
+        </div>
+
+        <button class="btn-wa-submit" onclick="sendWhatsApp()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Send via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEW -->
+<section class="review-section" id="reviews">
+  <div class="container">
+    <div class="review-header reveal">
+      <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">What Clients Say</span></div>
+      <h2>Trusted by <em>Local Homeowners</em></h2>
+    </div>
+    <div class="review-card-main reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"We recently hired SP Outdoor Solutions to tackle our plain garden & create a space we could actually use, especially in the lead up to Summer. Not only did they provide exactly what we wanted, but honestly made our original design even better with their suggestions along the way. They took the time to understand our needs & our garden is looking amazing. Highly recommend to anyone in need of any garden projects. Thanks so much to Danny & his team for all their hard work this week."</p>
+      <div class="reviewer-info">
+        <div class="reviewer-avatar">M</div>
+        <div>
+          <div class="reviewer-name">Millie Robson</div>
+          <div class="reviewer-meta">Google Review · 1 month ago</div>
+        </div>
+        <div class="review-google-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Verified Google Review
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://www.google.com/search?q=SP+Outdoor+Solutions+Darlington" target="_blank" class="btn-outline" style="display:inline-flex; color:var(--forest); border-color:var(--stone); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; padding:0.9rem 2rem; text-decoration:none; transition:all 0.2s;">Leave a Review on Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:4rem;" class="reveal">
+      <div class="eyebrow" style="justify-content:center;"><div class="eyebrow-line"></div><span class="eyebrow-text">Get In Touch</span></div>
+      <h2>Ready to <em>Transform</em><br>Your Outdoor Space?</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-panel">
+        <h3>Contact Details</h3>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.14 2.18 2 2 0 012.13 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14z" stroke-width="1.5"/></svg></div>
+          <div>
+            <span class="contact-label">Phone / WhatsApp</span>
+            <a href="tel:+447456923739" class="contact-value">+44 7456 923739</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke-width="1.5"/><polyline points="22,6 12,13 2,6" stroke-width="1.5"/></svg></div>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:sp.outdoorsolutions@outlook.com" class="contact-value">sp.outdoorsolutions@outlook.com</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke-width="1.5"/></svg></div>
+          <div>
+            <span class="contact-label">Facebook</span>
+            <a href="https://www.facebook.com/p/SP-Outdoor-Solutions-61565940275452/" target="_blank" class="contact-value">SP Outdoor Solutions</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke-width="1.5"/></svg></div>
+          <div>
+            <span class="contact-label">Area</span>
+            <span class="contact-value">Darlington & Surrounding Areas</span>
+          </div>
+        </div>
+        <a href="https://wa.me/447456923739" target="_blank" class="wa-direct">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Message on WhatsApp
+        </a>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Opening Hours</h3>
+        <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-open">Open 24 Hours</span></div>
+        <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-open">Open 24 Hours</span></div>
+        <p style="font-size:0.78rem; color:var(--text2); margin-top:1.2rem; font-weight:300; line-height:1.6;">We're available around the clock. Drop us a WhatsApp message any time and we'll get back to you as soon as possible.</p>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Quick Quote</h3>
+        <p style="font-size:0.85rem; color:var(--text2); font-weight:300; line-height:1.7; margin-bottom:1.5rem;">Want a fast quote? Use our WhatsApp form above or tap below to message Danny directly on WhatsApp.</p>
+        <a href="#quote" style="display:block; text-align:center; background:var(--forest); color:var(--white); padding:1rem; font-size:0.75rem; font-weight:400; letter-spacing:0.16em; text-transform:uppercase; text-decoration:none; margin-bottom:0.8rem; transition:background 0.2s;">Get a Free Quote</a>
+        <a href="https://www.facebook.com/p/SP-Outdoor-Solutions-61565940275452/" target="_blank" style="display:block; text-align:center; background:transparent; color:var(--text2); padding:1rem; font-size:0.75rem; font-weight:300; letter-spacing:0.14em; text-transform:uppercase; text-decoration:none; border:1px solid var(--stone); transition:all 0.2s;">View on Facebook</a>
+        <div style="margin-top:2rem; padding:1.2rem; background:var(--cream); text-align:center;">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:2rem; color:var(--gold2);">5.0 ★</div>
+          <div style="font-size:0.65rem; font-weight:300; letter-spacing:0.18em; text-transform:uppercase; color:var(--text2); margin-top:0.3rem;">Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="eyebrow" style="justify-content:center;" ><div class="eyebrow-line"></div><span class="eyebrow-text">Start Your Project</span></div>
+    <h2 style="margin-bottom:1rem;">Your Dream Garden<br><em>Starts With a Message</em></h2>
+    <p>No obligation. No faff. Just send us a WhatsApp and let's talk about what you have in mind.</p>
+    <a href="#quote" class="btn-wa" style="display:inline-flex; position:relative;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--forest)" position="relative" z-index="1"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Get a Free WhatsApp Quote</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand-name">SP Outdoor Solutions</span>
+        <span class="footer-brand-sub">Luxury Landscaping · Darlington</span>
+        <p class="footer-tagline">Transforming outdoor spaces for homes, hotels and businesses across Darlington and the surrounding area. Previously SP Property Maintenance.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Paving & Tiling</a></li>
+          <li><a href="#services">Garden Design</a></li>
+          <li><a href="#services">Fencing</a></li>
+          <li><a href="#services">Power Washing</a></li>
+          <li><a href="#services">Guttering</a></li>
+          <li><a href="#services">Commercial</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+447456923739">+44 7456 923739</a></li>
+          <li><a href="mailto:sp.outdoorsolutions@outlook.com">sp.outdoorsolutions@outlook.com</a></li>
+          <li><a href="https://wa.me/447456923739" target="_blank">WhatsApp Us</a></li>
+          <li><a href="https://www.facebook.com/p/SP-Outdoor-Solutions-61565940275452/" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SP Outdoor Solutions. All rights reserved.</span>
+      <span>Darlington & Surrounding Areas</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Custom cursor
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursorRing');
+let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+document.addEventListener('mousemove', e => {
+  mouseX = e.clientX; mouseY = e.clientY;
+  cursor.style.transform = `translate(${mouseX - 4}px, ${mouseY - 4}px)`;
+});
+function animateRing() {
+  ringX += (mouseX - ringX - 18) * 0.12;
+  ringY += (mouseY - ringY - 18) * 0.12;
+  ring.style.transform = `translate(${ringX}px, ${ringY}px)`;
+  requestAnimationFrame(animateRing);
+}
+animateRing();
+
+// Navbar scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+
+// WhatsApp quote form
+function sendWhatsApp() {
+  const name = document.getElementById('fname').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const property = document.getElementById('property').value;
+  const details = document.getElementById('details').value.trim();
+
+  if (!name || !service) {
+    alert('Please enter your name and select a service.');
+    return;
+  }
+
+  let msg = `Hi Danny! I'd like a free quote from SP Outdoor Solutions.\n\n`;
+  msg += `*Name:* ${name}\n`;
+  if (phone) msg += `*Phone:* ${phone}\n`;
+  msg += `*Service:* ${service}\n`;
+  if (property) msg += `*Property Type:* ${property}\n`;
+  if (details) msg += `*Details:* ${details}\n`;
+  msg += `\nPlease let me know your availability. Thanks!`;
+
+  const encoded = encodeURIComponent(msg);
+  window.open(`https://wa.me/447456923739?text=${encoded}`, '_blank');
+}
+</script>
+</body>
+</html>
